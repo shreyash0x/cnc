@@ -1,0 +1,17 @@
+﻿part,name,material,qty,face,plate,batch_total_g,batch_support_and_brim_g,batch_net_g
+Y15,Closed end Y socket,Black,4,y,R15-A-Frame,14.4644,2.192,12.2724
+G15L,Portal truck L,Black,1,-y,R15-B-Gantry,19.9544,4.8845,15.0698
+M15,Integral motor arch,Black,1,z,R15-A-Frame,11.8034,1.4581,10.3453
+I15,Side-by-side front returns,Black,2,y,R15-A-Frame,34.3697,7.5741,26.7956
+G15R,Portal truck R,Black,1,-y,R15-B-Gantry,19.5525,4.9678,14.5848
+M16,Integral motor arch,Black,1,z,R15-A-Frame,13.832,2.1465,11.6855
+K15,Twin plane GT2 saddle,Black,1,-y,R15-B-Gantry,16.0828,3.108,12.9748
+H02,Thumbwheel / height,Orange,2,y,R15-C-Pen,1.1879,0.0281,1.1598
+H03,"Twin height slides, lift guide and servo flange",Orange,1,y,R15-C-Pen,7.3111,0.9679,6.3432
+H04,"V yoke, captive lift and follower",Orange,1,-z,R15-C-Pen,9.25,0.8009,8.449
+H05,Thumbwheel / pressure,Orange,1,y,R15-C-Pen,0.8236,0.0135,0.8101
+H06,Circular pressure pad,Black,1,y,R15-B-Gantry,0.1691,0.012,0.1572
+H07,Removable pen spring bridge,Black,1,y,R15-B-Gantry,0.246,0.0313,0.2147
+K16,Dual belt pressure bar,Orange,1,y,R15-C-Pen,2.1924,0.0,2.1924
+S15,625RS smooth sleeve • Ø19,Orange,2,-z,R15-C-Pen,2.3118,0.2924,2.0193
+S16,Split outer-race keeper,Orange,2,-z,R15-C-Pen,0.1046,0.0,0.1046

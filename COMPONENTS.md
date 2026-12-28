@@ -50,7 +50,7 @@ One documented 600-piece assortment covers the quantities below. The 20 mm screw
 
 ## Printed parts
 
-Each color STL includes every copy in its column. The CSV provides the full set of part names and original print orientations. [Print quantities](Print/PrintList.csv)
+Use the three grouped [plates](Printables/README.md) once each. A carries eight frame parts, B carries five gantry parts and C carries ten pen and return parts. Black and orange are suggested colours. One spool of PETG is sufficient. The [print list](Printables/PrintList.csv) gives part names, plate assignments and print orientations.
 
 | Part | Component | Black | Orange |
 |---|---|---:|---:|

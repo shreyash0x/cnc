@@ -2,13 +2,17 @@
 
 [Open in FreeCAD](PLOT02_R15.FCStd) · [Full project with engineering report](R15.zip) · [Parts and hardware](COMPONENTS.md) · [CNC simulation replay](Replay.html)
 
-[Printable STL files](Printables/) · [Download the print ZIP](Printables/R15-Print.zip) · [Check the fits first](Printables/FitSamples/README.md)
+**[Black and orange STLs](STL/)** · Print each colour once for all 23 parts. The two plates use an estimated **155.87 g of PETG** including supports and brim.
+
+[Three-plate alternative and individual files](Printables/) · [Three-plate print ZIP](Printables/R15-Print.zip) · [Check the fits first](Printables/FitSamples/README.md)
 
 ![Revised R15 with the simulated drawing](Overview.png)
 
 The existing R15 uses one return spring and the original hardware. This revision stiffens the pen follower, optical switch support and motor brackets. Chamfers guide the bearings into the carriage and trucks. The front return towers have a flat print face and rounded access openings.
 
-## Print sequence
+## Three-plate print sequence
+
+Skip the production plates below if you use the [two-colour set](STL/). Both sets make the same parts.
 
 Start with the [ten fit tests](Printables/FitSamples/README.md). Verify the H03 channel and H04 tongue, the real pulley with its two washers, and the rod and bearing fits. Print one of each production plate after the samples fit. See the [print guide](Printables/README.md) and [plate layout](Printables/Layout.png).
 

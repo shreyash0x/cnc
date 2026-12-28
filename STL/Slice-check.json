@@ -1,0 +1,238 @@
+{
+  "slicer": "PrusaSlicer 2.9.8",
+  "cli_log_level": 2,
+  "mode": "Offline G-code export. Machine start and end sequences omitted.",
+  "bed_mm": [
+    220,
+    220
+  ],
+  "nozzle_mm": 0.2,
+  "nominal_layer_mm": 0.12,
+  "first_layer_mm": 0.14,
+  "filament": "PETG",
+  "diameter_mm": 1.75,
+  "density_g_cm3": 1.27,
+  "plates": {
+    "R15-Black": {
+      "stl_sha256": "3ac49b71e42de7d041131f59ef8f6e549cc3c5ddfe442640979428f1574c6d1d",
+      "ini_sha256": "3edd3b11bb9d5eb7f1039190537f496ccf7dd49de0e8f29919206a599283d04f",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "pieces": 13,
+      "quantities": {
+        "Y15": 4,
+        "G15L": 1,
+        "M15": 1,
+        "I15": 2,
+        "G15R": 1,
+        "M16": 1,
+        "K15": 1,
+        "H06": 1,
+        "H07": 1
+      },
+      "model_xyz_mm": [
+        203.933,
+        203.884,
+        73.0
+      ],
+      "approx_min_xy_part_gap_mm": 7.81,
+      "extrusion_xy_limits_mm": {
+        "min_x": 6.358,
+        "min_y": 6.345,
+        "max_x": 214.626,
+        "max_y": 212.136
+      },
+      "layer_changes_including_support": 1108,
+      "filament_g": 132.6857,
+      "support_g": 27.0967,
+      "brim_g": 0.7803,
+      "estimated_duration": "2d 9h 35m 33s",
+      "max_estimated_unbacked_bridge_segment_mm_0.5mm_search": 7.006,
+      "parts": [
+        {
+          "id": "Y15",
+          "model_height_mm": 17.7,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 17.66
+        },
+        {
+          "id": "Y15",
+          "model_height_mm": 17.7,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 17.66
+        },
+        {
+          "id": "Y15",
+          "model_height_mm": 17.7,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 17.66
+        },
+        {
+          "id": "Y15",
+          "model_height_mm": 17.7,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 17.66
+        },
+        {
+          "id": "G15L",
+          "model_height_mm": 67.12,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 67.1
+        },
+        {
+          "id": "M15",
+          "model_height_mm": 60.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 60.02
+        },
+        {
+          "id": "I15",
+          "model_height_mm": 33.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 33.02
+        },
+        {
+          "id": "I15",
+          "model_height_mm": 33.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 33.02
+        },
+        {
+          "id": "G15R",
+          "model_height_mm": 67.12,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 67.1
+        },
+        {
+          "id": "M16",
+          "model_height_mm": 73.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 72.98
+        },
+        {
+          "id": "K15",
+          "model_height_mm": 33.65,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 33.62
+        },
+        {
+          "id": "H06",
+          "model_height_mm": 4.2,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 4.22
+        },
+        {
+          "id": "H07",
+          "model_height_mm": 5.9,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 5.9
+        }
+      ]
+    },
+    "R15-Orange": {
+      "stl_sha256": "666f2d87d7d6e0f106a0284f0e2d9cc9233608da2c3bb48afaa8eaa24f19eb9a",
+      "ini_sha256": "d2c633d7095f172f443056c80be6a0d4ae59cb786b73f747d203b7f3de1f2544",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "positive_volume": true,
+      "pieces": 10,
+      "quantities": {
+        "H02": 2,
+        "H03": 1,
+        "H04": 1,
+        "H05": 1,
+        "K16": 1,
+        "S15": 2,
+        "S16": 2
+      },
+      "model_xyz_mm": [
+        194.28,
+        79.28,
+        51.3
+      ],
+      "approx_min_xy_part_gap_mm": 10.0,
+      "extrusion_xy_limits_mm": {
+        "min_x": 9.98,
+        "min_y": 67.48,
+        "max_x": 207.034,
+        "max_y": 149.535
+      },
+      "layer_changes_including_support": 736,
+      "filament_g": 23.1813,
+      "support_g": 2.1029,
+      "brim_g": 0,
+      "estimated_duration": "10h 1m 38s",
+      "max_estimated_unbacked_bridge_segment_mm_0.5mm_search": 0.197,
+      "parts": [
+        {
+          "id": "H02",
+          "model_height_mm": 7.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 6.98
+        },
+        {
+          "id": "H02",
+          "model_height_mm": 7.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 6.98
+        },
+        {
+          "id": "H03",
+          "model_height_mm": 20.2,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 20.18
+        },
+        {
+          "id": "H04",
+          "model_height_mm": 51.3,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 51.26
+        },
+        {
+          "id": "H05",
+          "model_height_mm": 7.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 6.98
+        },
+        {
+          "id": "K16",
+          "model_height_mm": 3.0,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 3.02
+        },
+        {
+          "id": "S15",
+          "model_height_mm": 8.4,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 8.42
+        },
+        {
+          "id": "S15",
+          "model_height_mm": 8.4,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 8.42
+        },
+        {
+          "id": "S16",
+          "model_height_mm": 0.8,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 0.74
+        },
+        {
+          "id": "S16",
+          "model_height_mm": 0.8,
+          "first_extrusion_z_mm": 0.14,
+          "last_extrusion_z_mm": 0.74
+        }
+      ]
+    }
+  },
+  "total_production_g": 155.867
+}

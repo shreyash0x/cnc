@@ -12,6 +12,7 @@ Quantities are for one plotter. See the hardware guide in the project archive fo
 | Motion | 625RS bearing | 2 | Ø5 × Ø16 × 5 mm, fits S15 with S16 keeper |
 | Motion | Open GT2 belt | 5 m | 6 mm wide, 2 mm pitch. Start with two 2 m lengths. |
 | Pen lift | MG90S servo | 1 | Include horn, lead and factory spline screw |
+| Pen lift | Smooth steel dowel | 1 | Ø3 × 40 mm, retained by H04 and H07 |
 | Pen lift | Return spring | 1 | Target Ø4 × 20 mm, 0.30 mm wire |
 | Pen lift | Pen and compliant grip pad | 1 each | 11 mm nominal pen barrel and Ø8 × 0.5 mm rubber pad |
 | Deck | MDF sheet | 4 | 300 × 450 × 5 mm before cutting, bonded into a 600 × 450 × 10 mm deck |
@@ -34,23 +35,28 @@ Quantities are for one plotter. See the hardware guide in the project archive fo
 
 ## M3 assembly hardware
 
-One documented 600-piece assortment covers the quantities below. The 20 mm screws include the four front idler axles. Factory device hardware is listed with its device.
+The current R15 assembly uses 17 M3 × 16 button heads and 26 M3 × 20 socket heads. Use two of the 20 mm screws on the rear Y switch. Both X switch screws remain M3 × 8. All 6 mm screws are spares.
 
-| Item | Qty used |
-|---|---:|
-| M3 × 8 mm | 10 |
-| M3 × 10 mm | 3 |
-| M3 × 12 mm | 2 |
-| M3 × 16 mm | 19 |
-| M3 × 20 mm | 24 |
-| M3 × 25 mm | 4 |
-| M3 × 30 mm | 1 |
-| M3 nuts | 66 |
-| M3 flat washers | 17 |
+Check the assumed Ø5.70 × 1.65 mm button heads and 5.50 mm nut width across flats on delivery. Nut thickness is 2.50 mm. The height wheels have Ø5.88 mm head recesses. The three wheel assemblies sit 0.10 mm farther out. The controller rests on pairs of nuts totalling 5.00 mm per support. Use Ø3.2 × Ø7 × 0.5 mm SS304 washers. Allow 8.4 mm below the deck for the Y switch screws and confirm the feet maintain table clearance.
+
+FreeCAD checks of the affected components found no unintended overlap at 64 drawing and home positions, 195 parking samples and 31 lift angles. The rear switch has 0.15 mm nominal fork clearance and 3.60 mm nominal table clearance. Actual hardware, printed fits and loaded feet need physical checks. The earlier stress results, renders and replay describe the previous hardware. The captive pin revision changes H04 and H07.
+
+| M3 item | Cart | Used | Spare |
+|---|---:|---:|---:|
+| 6 mm socket | 20 | 0 | 20 |
+| 8 mm socket | 20 | 10 | 10 |
+| 10 mm socket | 10 | 3 | 7 |
+| 12 mm socket | 10 | 2 | 8 |
+| 16 mm button | 30 | 17 | 13 |
+| 20 mm socket | 30 | 26 | 4 |
+| 25 mm socket | 20 | 4 | 16 |
+| 30 mm socket | 5 | 1 | 4 |
+| Nut | 80 | 66 | 14 |
+| Flat washer | 30 | 17 | 13 |
 
 ## Printed parts
 
-Use the three grouped [plates](Printables/README.md) once each. A carries eight frame parts, B carries five gantry parts and C carries ten pen and return parts. Black and orange are suggested colours. One spool of PETG is sufficient. The [print list](Printables/PrintList.csv) gives part names, plate assignments and print orientations.
+Print both colour plates once or use the individual parts in the quantities below.
 
 | Part | Component | Black | Orange |
 |---|---|---:|---:|
@@ -62,10 +68,10 @@ Use the three grouped [plates](Printables/README.md) once each. A carries eight 
 | I15 | Front return mount | 2 | |
 | K15 | GT2 saddle | 1 | |
 | H06 | Circular pressure pad | 1 | |
-| H07 | Pen spring bridge | 1 | |
+| H07 | Split spring bridge | 1 | |
 | H02 | Height thumbwheel | | 2 |
 | H03 | Lift guide and servo flange | | 1 |
-| H04 | Pen yoke and lift follower | | 1 |
+| H04 | Blind socket pen yoke | | 1 |
 | H05 | Pen pressure thumbwheel | | 1 |
 | K16 | Belt pressure bar | | 1 |
 | S15 | 625RS smooth sleeve | | 2 |

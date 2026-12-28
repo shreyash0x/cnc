@@ -1,0 +1,13 @@
+tip -1 0 overlap mm3 0.75199
+tip -1 0.25 overlap mm3 0.18269
+tip -1 0.5 overlap mm3 0.0
+tip 1 0 overlap mm3 0.75199
+tip 1 0.25 overlap mm3 0.18269
+tip 1 0.5 overlap mm3 0.0
+lift 0 pin bottom 25.85 engagement 10.5 10.999999999999993
+lift 0 pin bottom 31.35 engagement 5.0 16.499999999999993
+lift 3.41 pin bottom 29.26 engagement 10.500000000000004 14.410000000000004
+lift 3.41 pin bottom 31.35 engagement 8.410000000000004 16.499999999999993
+lift 4.5 pin bottom 30.35 engagement 10.5 15.499999999999993
+lift 4.5 pin bottom 31.35 engagement 9.5 16.499999999999993
+PASS - both end stops obstruct axial escape. No elastic response simulated.

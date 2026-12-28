@@ -1,0 +1,1 @@
+PASS 7 virtual pin cases: nominal, missing switch, stuck switch, page limit, diagonal, stop, unexpected endstop

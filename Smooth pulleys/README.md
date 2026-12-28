@@ -15,4 +15,6 @@ Use one smooth pulley per side with an M3 × 16 button screw, nut and a 3.2 × 5
 
 Use one of each plate at 100% in millimetres on a 220 × 220 mm bed. Follow the [base printing guidance](../STL/README.md) for orientation and material. Slice again and inspect supports. Original time and material estimates do not apply.
 
-The saved assembly reopened and the changed solids passed FreeCAD validity checks. Static checks found no interference with the new smooth wheels, screws or shims. The simplified belts intersect the rear motor pulley models by about 4.44 mm³ each at the unchanged drive wraps. Both STL plates reloaded as closed volumes. Full motion, slicing and physical fit remain unverified.
+## Simulation and slicing results
+
+The [test report](Checks/README.md) covers 259 collision stations, two drawing replays, 17 structural cases, 11 infill sensitivity cases and both print plates. The saved belts include recesses for the rear drive teeth. Run upright with free pen return. Confirm the actual pulley dimensions and test both trucks before committing to a full print.

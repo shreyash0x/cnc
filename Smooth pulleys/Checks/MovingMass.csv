@@ -1,0 +1,88 @@
+﻿key,group,name,g,source
+N009,Gantry,M3 x 20 sleeve pinch / socket 12.9,1.97413,steel CAD volume x 7.85 g/cm3
+N010,Gantry,LM8UU • Y slide,14.0,assumed including wipers
+N011,Gantry,M3 x 20 sleeve pinch / socket 12.9,1.97413,steel CAD volume x 7.85 g/cm3
+N012,Gantry,LM8UU • Y slide,14.0,assumed including wipers
+N013,Gantry,M3 x 25 rail pinch / socket 12.9,2.25158,steel CAD volume x 7.85 g/cm3
+N014,Gantry,M3 x 25 rail pinch / socket 12.9,2.25158,steel CAD volume x 7.85 g/cm3
+N015,Gantry,M3 x 8 • X opto / socket 12.9,1.30827,steel CAD volume x 7.85 g/cm3
+N016,Gantry,M3 x 8 • X opto / socket 12.9,1.30827,steel CAD volume x 7.85 g/cm3
+N017,Gantry,Portal truck L,14.93744,sliced net mass per piece
+N045,Gantry,A1   Flyrobo smooth GT2 3 mm bore / 6 mm belt,7.0,assumed black idler
+N046,Gantry,N046   M3 x 16 Flyrobo axle,1.47328,steel CAD volume x 7.85 g/cm3
+N047,Gantry,N047   Inner race shim 3.2 x 5 x 0.5,0.0455,steel CAD volume x 7.85 g/cm3
+N048,Gantry,20T toothed return,5.5,assumed toothed idler
+N049,Gantry,M3 x 16 • corner / button 10.9,1.47328,steel CAD volume x 7.85 g/cm3
+N050,Gantry,M3 flat washer,0.11948,steel CAD volume x 7.85 g/cm3
+N061,Gantry,M3 x 20 sleeve pinch / socket 12.9,1.97413,steel CAD volume x 7.85 g/cm3
+N062,Gantry,LM8UU • Y slide,14.0,assumed including wipers
+N063,Gantry,M3 x 20 sleeve pinch / socket 12.9,1.97413,steel CAD volume x 7.85 g/cm3
+N064,Gantry,LM8UU • Y slide,14.0,assumed including wipers
+N065,Gantry,M3 x 25 rail pinch / socket 12.9,2.25158,steel CAD volume x 7.85 g/cm3
+N066,Gantry,M3 x 25 rail pinch / socket 12.9,2.25158,steel CAD volume x 7.85 g/cm3
+N067,Gantry,Portal truck R,14.44755,sliced net mass per piece
+N095,Gantry,B1   Flyrobo smooth GT2 3 mm bore / 6 mm belt,7.0,assumed black idler
+N096,Gantry,N096   M3 x 16 Flyrobo axle,1.47328,steel CAD volume x 7.85 g/cm3
+N097,Gantry,N097   Inner race shim 3.2 x 5 x 0.5,0.0455,steel CAD volume x 7.85 g/cm3
+N098,Gantry,20T toothed return,5.5,assumed toothed idler
+N099,Gantry,M3 x 16 • corner / button 10.9,1.47328,steel CAD volume x 7.85 g/cm3
+N100,Gantry,M3 flat washer,0.11948,steel CAD volume x 7.85 g/cm3
+N102,Gantry,X axis • 8 x 400,157.83361,steel CAD volume x 7.85 g/cm3
+N103,Gantry,X axis • 8 x 400,157.83361,steel CAD volume x 7.85 g/cm3
+N104,Tool,X1 / LM8UU,14.0,assumed including wipers
+N105,Tool,Wiper seals,0.0,included with bearing
+N106,Tool,X2 / LM8UU,14.0,assumed including wipers
+N107,Tool,Wiper seals,0.0,included with bearing
+N108,Tool,X3 / LM8UU,14.0,assumed including wipers
+N109,Tool,Wiper seals,0.0,included with bearing
+N110,Tool,Twin plane GT2 saddle,12.97638,sliced net mass per piece
+N111,Tool,J48  Height lock  M3×16 / button 10.9,1.1016,steel CAD volume x 7.85 g/cm3
+N112,Tool,J48  M3 nut,0.3754,steel CAD volume x 7.85 g/cm3
+N113,Tool,Lock / bearing washer,0.11948,steel CAD volume x 7.85 g/cm3
+N114,Tool,Thumbwheel / height,0.57989,sliced net mass per piece
+N115,Tool,Wheel jam nut,0.3754,steel CAD volume x 7.85 g/cm3
+N116,Tool,J49  Height lock  M3×16 / button 10.9,1.1016,steel CAD volume x 7.85 g/cm3
+N117,Tool,J49  M3 nut,0.3754,steel CAD volume x 7.85 g/cm3
+N118,Tool,Lock / bearing washer,0.11948,steel CAD volume x 7.85 g/cm3
+N119,Tool,Thumbwheel / height,0.57989,sliced net mass per piece
+N120,Tool,Wheel jam nut,0.3754,steel CAD volume x 7.85 g/cm3
+N121,Tool,"Twin height slides, lift guide and servo flange",6.34317,sliced net mass per piece
+N122,Tool,MG90S / body,13.4,13.4 g servo and horn booked at N122
+N123,Tool,MG90S / mounting lug,0,13.4 g servo and horn booked at N122
+N124,Tool,MG90S / M3 x 12 / socket 12.9,1.53023,steel CAD volume x 7.85 g/cm3
+N125,Tool,MG90S / mounting lug,0,13.4 g servo and horn booked at N122
+N126,Tool,MG90S / M3 x 12 / socket 12.9,1.53023,steel CAD volume x 7.85 g/cm3
+N127,Tool,MG90S / gearhead,0,13.4 g servo and horn booked at N122
+N128,Tool,MG90S / shaft,0,13.4 g servo and horn booked at N122
+N129,Tool,Horn / cam,0,13.4 g servo and horn booked at N122
+N130,Tool,Horn / spline screw,0,13.4 g servo and horn booked at N122
+N131,Tool,Pen yoke with 3.30 mm blind seat,8.45524,sliced net mass per piece
+N132,Tool,Pen / nut in V yoke,0.3754,steel CAD volume x 7.85 g/cm3
+N133,Tool,J50  Pen screw  M3×30 / socket 12.9,2.15734,steel CAD volume x 7.85 g/cm3
+N134,Tool,Thumbwheel / pressure,0.81004,sliced net mass per piece
+N135,Tool,Wheel jam nut,0.3754,steel CAD volume x 7.85 g/cm3
+N136,Tool,Adhesive rubber grip 8 x 0.5,0.03,rubber pad estimate
+N137,Tool,Circular pressure pad,0.1565,sliced net mass per piece
+N138,Tool,Ink nib,0,12 g pen booked at N140
+N139,Tool,Point,0,12 g pen booked at N140
+N140,Tool,Round test barrel,12,12 g pen booked at N140
+N141,Tool,Round test barrel,0,12 g pen booked at N140
+N142,Tool,Round test barrel,0,12 g pen booked at N140
+N143,Tool,Round test barrel,0,12 g pen booked at N140
+N144,Tool,M3 x 10 • X bearing keeper / socket 12.9,1.41925,steel CAD volume x 7.85 g/cm3
+N145,Tool,M3 x 10 • X bearing keeper / socket 12.9,1.41925,steel CAD volume x 7.85 g/cm3
+N146,Tool,M3 x 10 • X bearing keeper / socket 12.9,1.41925,steel CAD volume x 7.85 g/cm3
+N147,Tool,Spring bridge with split retaining lips,0.41892,sliced net mass per piece
+N148,Tool,"Pen return spring 4 x 20, wire 0.30",0.0774,steel CAD volume x 7.85 g/cm3
+N149,Tool,M3 x 16 • jaw / button 10.9,1.47328,steel CAD volume x 7.85 g/cm3
+N150,Tool,M3 x 16 • jaw / button 10.9,1.47328,steel CAD volume x 7.85 g/cm3
+N151,Tool,M3 x 16 • jaw / button 10.9,1.47328,steel CAD volume x 7.85 g/cm3
+N152,Tool,Dual belt pressure bar,2.19238,sliced net mass per piece
+N154,Gantry,X  / 33 × 10 optical PCB,6,6 g optical module booked at N154
+N156,Gantry,X  / fork,0,6 g optical module booked at N154
+N158,Gantry,X  / connector,0,6 g optical module booked at N154
+N160,Gantry,X  / keyway,0,6 g optical module booked at N154
+N244,Tool,X bearing keeper washer,0.11948,steel CAD volume x 7.85 g/cm3
+N245,Tool,X bearing keeper washer,0.11948,steel CAD volume x 7.85 g/cm3
+N246,Tool,X bearing keeper washer,0.11948,steel CAD volume x 7.85 g/cm3
+N252,Tool,Captive guide pin 3 x 40 mm,2.21907,steel CAD volume x 7.85 g/cm3

@@ -1,0 +1,6 @@
+original 51 4.437051191336571
+original 101 4.437051191336379
+reopened 51 37 True 0.0
+reopened 101 37 True 0.0
+rotation 45 pass
+rotation 95 pass
